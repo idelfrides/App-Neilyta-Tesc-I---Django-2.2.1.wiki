@@ -37,12 +37,10 @@ Os estudantes dos cursos:
 • Técnico em Finanças (1º, 2º e 3º)
 • Técnico em Informática (1º, 2º e 3º)
 4. Período e local de Realização
+
 Local: EEEP Francisca Neilyta C. Albuquerque
 Período: 04 a 07 de junho de 2019.
 ----------
-
-Check out the application layer of the project, called on Git Hub **SaPa-IoT-Web**  [Here](https://github.com/idelfrides/SaPa-IoT-Web/wiki)
-------------
 
 @Contributers: IDELFRIDES JORGE
 
