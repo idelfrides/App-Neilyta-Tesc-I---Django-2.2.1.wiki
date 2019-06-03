@@ -10,10 +10,9 @@ Django is a high-level Python Web framework that encourages rapid development an
 
 LERAN DJANGO : [Visit oficial website here](https://www.djangoproject.com/)
 
-### About the Project
+### About the Project: 
 
-
-** I NEILYTA TEC **
+**I NEILYTA TEC**
 
 1.Introdução
 A necessidade de adquirir conhecimento está em todas as classes sociais, o ser humano vive em
