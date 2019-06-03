@@ -23,9 +23,11 @@ agregar de forma positiva, pois esses novos conheciemntos podem ser uma poderosa
 para o seu futuro acadêmico e profissional.
 
 **2. Objetivos**
+
 **2.1 Geral**
 • Estimular no estudante o interesse pela observação, construção do conhecimento, troca de
 experiências, destacando assim o comprometimento da instituição com o ensino;
+
 **2.2 Específico**
 • Oferecer uma diversificada programação, com palestras, oficinas e minicursos;
 • Impulsionar, a partir dos temas abordados, o interesse dos alunos na área afim;
@@ -45,6 +47,7 @@ Os estudantes dos cursos:
 Local: EEEP Francisca Neilyta C. Albuquerque
 
 Período: 04 a 07 de junho de 2019.
+
 ----------
 
 @Contributers: IDELFRIDES JORGE
