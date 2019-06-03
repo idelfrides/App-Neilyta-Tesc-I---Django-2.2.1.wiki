@@ -1,4 +1,4 @@
-# Welcome to the App-Neilyta-Tesc-I---Django-2.2.1 wiki!
+# Welcome to the App Neilyta Tesc I - Django-2.2.1 wiki!
 
 
 The App brings a home page about the event - **NEILYTA TEC I** 
@@ -20,7 +20,7 @@ A necessidade de adquirir conhecimento está em todas as classes sociais, o ser 
 busca de novos conhecimentos para continuar no meio social, e quem não procura adquirir esses
 conhecimentos é deixado pra trás.
 O presente projeto visa trazer para a população discente novos conhecimentos que venham a
-agregar de forma positiva, pois esses novos conheciemntos podem ser uma poderosa ferramenta
+agregar de forma positiva, pois esses novos conhecimentos podem ser uma poderosa ferramenta
 para o seu futuro acadêmico e profissional.
 
 **2. Objetivos**
