@@ -1,8 +1,10 @@
 # Welcome to the App Neilyta Tesc I - Django-2.2.1 wiki!
 
 
-The App brings a home page about the event - **NEILYTA TEC I** 
-The App define five (5) categories: Professores | Alunos | Cursos | Professores que fazem parte da organização do evento | Alunos de destaque and build the CRUD operations for all categories.
+The App brings a home page about the event - **NEILYTA TEC I** .
+
+
+The App define five (5) categories: Professores | Alunos | Cursos | Professores que fazem parte da organização do evento | Alunos de destaque and build the CRUD (CREATE | READ | UPDATE | DELETE) operations for all categories.
 
 ### About Django
 
