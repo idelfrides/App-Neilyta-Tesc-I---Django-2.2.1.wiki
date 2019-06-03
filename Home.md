@@ -1,4 +1,4 @@
-#Welcome to the App-Neilyta-Tesc-I---Django-2.2.1 wiki!
+# Welcome to the App-Neilyta-Tesc-I---Django-2.2.1 wiki!
 
 
 The App brings a home page about the event - **NEILYTA TEC I** 
@@ -8,12 +8,12 @@ The App define five (5) categories: Professores | Alunos | Cursos | Professores 
 
 Django is a high-level Python Web framework that encourages rapid development and clean, pragmatic design. Built by experienced developers, it takes care of much of the hassle of Web development, so you can focus on writing your app without needing to reinvent the wheel. It’s free and open source.
 
-[Visit oficial website here](https://www.djangoproject.com/)
+LERAN DJANGO : [Visit oficial website here](https://www.djangoproject.com/)
 
 ### About the Project
 
 
-**I NEILYTA TEC**
+** I NEILYTA TEC **
 
 1.Introdução
 A necessidade de adquirir conhecimento está em todas as classes sociais, o ser humano vive em
