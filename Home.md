@@ -15,6 +15,7 @@ LERAN DJANGO : [Visit oficial website here](https://www.djangoproject.com/)
 **I NEILYTA TEC**
 
 **1.Introdução**
+
 A necessidade de adquirir conhecimento está em todas as classes sociais, o ser humano vive em
 busca de novos conhecimentos para continuar no meio social, e quem não procura adquirir esses
 conhecimentos é deixado pra trás.
