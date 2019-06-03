@@ -14,31 +14,36 @@ LERAN DJANGO : [Visit oficial website here](https://www.djangoproject.com/)
 
 **I NEILYTA TEC**
 
-1.Introdução
+**1.Introdução**
 A necessidade de adquirir conhecimento está em todas as classes sociais, o ser humano vive em
 busca de novos conhecimentos para continuar no meio social, e quem não procura adquirir esses
 conhecimentos é deixado pra trás.
 O presente projeto visa trazer para a população discente novos conhecimentos que venham a
 agregar de forma positiva, pois esses novos conheciemntos podem ser uma poderosa ferramenta
 para o seu futuro acadêmico e profissional.
-2. Objetivos
-2.1 Geral
+
+**2. Objetivos**
+**2.1 Geral**
 • Estimular no estudante o interesse pela observação, construção do conhecimento, troca de
 experiências, destacando assim o comprometimento da instituição com o ensino;
-2.2 Específico
+**2.2 Específico**
 • Oferecer uma diversificada programação, com palestras, oficinas e minicursos;
 • Impulsionar, a partir dos temas abordados, o interesse dos alunos na área afim;
 • Permitir aos alunos atualização de conhecimentos através de palestras, oficinas e
 minicursos;
-3. Público-alvo
+
+**3. Público-alvo**
+
 Os estudantes dos cursos:
 • Técnico em Agropecuária (1º e 2º)
 • Técnico em Eletromecânica (1º, 2º e 3º)
 • Técnico em Finanças (1º, 2º e 3º)
 • Técnico em Informática (1º, 2º e 3º)
-4. Período e local de Realização
+
+**4. Período e local de Realização**
 
 Local: EEEP Francisca Neilyta C. Albuquerque
+
 Período: 04 a 07 de junho de 2019.
 ----------
 
