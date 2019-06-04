@@ -12,6 +12,13 @@ Django is a high-level Python Web framework that encourages rapid development an
 
 LERAN DJANGO : [Visit oficial website here](https://www.djangoproject.com/)
 
+
+### Tecnologies
+
+This project use Bootstrap 4 to build from end pages, views. 
+Learn Bootstrap 4 --> check out this [website](https://getbootstrap.com/)
+
+
 ### About the Project: 
 
 **I NEILYTA TEC**
