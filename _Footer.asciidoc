@@ -3,5 +3,5 @@ IDELFRIDES JORGE
 ### War Machine 
 
 Never Give Up
-https://github.com/idelfrides/App_Page_Captura_image/wiki[eu]
-[Follow me on Github](https://github.com/idelfrides/)
+
+https://github.com/idelfrides/[Follow me on Github]
