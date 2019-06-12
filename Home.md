@@ -6,20 +6,20 @@ The App brings a home page about the event - **NEILYTA TEC I** .
 
 The App define five (5) categories: Professores | Alunos | Cursos | Professores que fazem parte da organização do evento | Alunos de destaque and build the CRUD (CREATE | READ | UPDATE | DELETE) operations for all categories.
 
-### About Django
+## About Django
 
 Django is a high-level Python Web framework that encourages rapid development and clean, pragmatic design. Built by experienced developers, it takes care of much of the hassle of Web development, so you can focus on writing your app without needing to reinvent the wheel. It’s free and open source.
 
 LERAN DJANGO : [Visit oficial website here](https://www.djangoproject.com/)
 
 
-### Tecnologies
+## Tecnologies
 
 This project use Bootstrap 4 to build from end pages, views. 
 Learn Bootstrap 4 --> check out this [website](https://getbootstrap.com/)
 
 
-### About the Project: 
+## About the Project: 
 
 **I NEILYTA TEC**
 
@@ -58,8 +58,13 @@ Local: EEEP Francisca Neilyta C. Albuquerque
 
 Período: 04 a 07 de junho de 2019.
 
-----------
 
+## Contributions 
+
+Maybe we can build the best website of event for State School of Vocational Education (In Brazil - Escola Estadual de Ensino Profissionalizante(EEEP)) app together, so feel free to  start a chat orsend pull requests.
+
+
+--------
 @Contributers: IDELFRIDES JORGE
 
 Mail me by idelfridesjorge@alu.ufc.br
